@@ -1,0 +1,11 @@
+{
+  "name": "local.quick-archive",
+  "title": "Quick Archive",
+  "description": "Archive sessions from the Coding sidebar on hover.",
+  "version": "1.0.0",
+  "icon": "archive",
+  "requires": [
+    "pi.coding",
+    "pi.sessions"
+  ]
+}
